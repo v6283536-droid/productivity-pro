@@ -1,0 +1,50 @@
+PRODUCTIVITYPRO - DEMONSTRATION
+Sample records loaded successfully.
+
+============================================================================================================
+task_id                                    title category priority   due_date      status
+      1 Complete Python file handling assignment    Study     High 2026-12-08   Completed
+      2           Prepare physics practical viva  College     High 2026-12-09 In Progress
+      3            Build ProductivityPro project  Project     High 2026-12-12 In Progress
+      4                          Morning workout   Health   Medium 2026-12-07   Completed
+      5                     Organise study notes Personal      Low 2026-12-15     Pending
+      6                Practice Python functions    Study   Medium 2026-12-10     Pending
+      7             Review project documentation  Project   Medium 2026-12-13   Completed
+============================================================================================================
+
+Search test: 'Python'
+
+============================================================================================================
+task_id                                    title category priority   due_date    status
+      1 Complete Python file handling assignment    Study     High 2026-12-08 Completed
+      6                Practice Python functions    Study   Medium 2026-12-10   Pending
+============================================================================================================
+
+Analytics and charts:
+
+PRODUCTIVITY SUMMARY
+Total tasks: 7 | Completed: 3 | In progress: 2
+Pending: 2 | Overdue: 0 | Completion rate: 42.9%
+
+Tasks by category:
+category
+College     1
+Health      1
+Personal    1
+Project     2
+Study       2
+
+Generated charts: reports/tasks_by_status.png, tasks_by_category.png, completion_trend.png
+Demo completed successfully.
+
+ERROR OUTPUT:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
